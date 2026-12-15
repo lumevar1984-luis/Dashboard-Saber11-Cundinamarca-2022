@@ -1,6 +1,6 @@
 [theme]
 base = "light"
-primaryColor = "#257de0"             # botones, sliders, elementos seleccionados
+primaryColor = "#25e028"             # botones, sliders, elementos seleccionados
 backgroundColor = "#d9eeed"          # fondo de la página
 secondaryBackgroundColor = "#ffffff" # fondo de cajas y widgets
 textColor = "#1e324e"
